@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Healthy Lifestyle 🌸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌸 My Healthy Lifestyle 🌸</h1>
+    </header>
+
+    <main>
+        <div class="box-container">
+            <!-- First Box: Healthy Tips -->
+            <div class="box" id="tips-box">
+                <h2>💡 Healthy Tips</h2>
+                <p id="tip-text">Click below for a cute tip! 🥰</p>
+                <button onclick="getTip()">Get Tip ✨</button>
+            </div>
+
+            <!-- Second Box: Types of People -->
+            <div class="box" id="people-box">
+                <h2>🧍‍♂️ What do you need?</h2>
+                <p>do you want to- 💖</p>
+                <div class="people-buttons">
+                    <button onclick="showTasks('fat')">Lose weight🥗</button>
+                    <button onclick="showTasks('highSugar')">eat less sugar🍬</button>
+                    <button onclick="showTasks('diabetes')">prevent Diabetes🩺</button>
+                    <button onclick="showTasks('sick')">Prevent Sickness🤒</button>
+                    <button onclick="showTasks('muscles')">Gain big muscles💪</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Task Section -->
+        <div id="task-section" style="display:none;">
+            <h2 id="task-title">Tasks</h2>
+            <ul id="task-list"></ul>
+        </div>
+
+        <!-- Stickers Section -->
+        <div id="stickers-section">
+            <h2>🎉 Stickers Earned 🎉</h2>
+            <div id="sticker-container"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
